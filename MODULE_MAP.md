@@ -4,6 +4,18 @@ Generated from the current .tg source tree for **tigr-pe**.
 
 - Distribution/import identifiers: `pe_demos, pe_fileio, pe_inspect, pe_writer`
 
+## Capabilities
+
+Install with `daomai install tigr-pe`. Imports: `pe`, `pe_demos`, `pe_fileio`, `pe_inspect`, `pe_writer`. Depends on `tigr-bytesutil`. See the [consumer example](README.md#import).
+
+| Task | Public API | Source owner |
+| --- | --- | --- |
+| Emit PE32+ images with sections, DLL imports and DIR64 relocations | `PeImage`, `pe_add_import`, `pe_layout`, `pe_add_reloc64`, `pe_emit` | `pe/images/pe_writer.tg` |
+| Inspect image headers, sections, import tables and relocations | `pe_verify`, `pe_headers_ok`, `pe_list_sections`, `pe_list_imports`, `pe_count_relocs` | `pe/images/pe_inspect.tg` |
+| Generate demo executable images and write their bytes to disk | `pe_demo_exit42`, `pe_demo_hello`, `pe_write_binary` | `pe/samples/pe_demos.tg`, `pe/storage/pe_fileio.tg` |
+
+Build and inspect images on Windows x64 and Linux x64. The emitted images target Windows x64 PE32+ and use caller-supplied machine code.
+
 ## Source ownership
 
 - `pe/samples/pe_demos.tg`
