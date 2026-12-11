@@ -1,0 +1,26 @@
+{
+  "name": "tigr-pe",
+  "description": "Build and inspect Windows x64 PE32+ executable images from Tigr.",
+  "latest": "v0.1.2",
+  "versions": {
+    "v0.1.2": {
+      "dependencies": {
+        "tigr-bytesutil": "v0.1.5"
+      },
+      "url": "https://github.com/conkiubebong/tigr-pe/releases/download/v0.1.2/tigr-pe-v0.1.2.zip",
+      "sha256": "b426ceaaa2bb417df93ebc1c77524ba12e90ca4d3f5da75c96d9d05847e09240",
+      "date": "2026-12-11"
+    }
+  },
+  "imports": [
+    "pe",
+    "pe_demos",
+    "pe_fileio",
+    "pe_inspect",
+    "pe_writer"
+  ],
+  "verified_targets": [
+    "windows-x64",
+    "linux-x64"
+  ]
+}
